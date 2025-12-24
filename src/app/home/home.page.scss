@@ -25,3 +25,134 @@
 #container a {
   text-decoration: none;
 }
+budget-summary {
+  margin-bottom: 24px;
+  
+  ion-card {
+    margin: 8px 0;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    
+    &.balance-card {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      
+      h1 {
+        font-size: 36px;
+        font-weight: 700;
+        margin: 0;
+      }
+      
+      p {
+        color: rgba(255, 255, 255, 0.8);
+      }
+    }
+    
+    &.summary-card {
+      ion-card-content {
+        text-align: center;
+        padding: 16px;
+      }
+      
+      ion-icon {
+        display: block;
+      }
+      
+      p {
+        font-size: 12px;
+        color: rgba(0, 0, 0, 0.6);
+        margin: 4px 0;
+      }
+      
+      h2 {
+        font-size: 20px;
+        font-weight: 600;
+        margin: 8px 0 0 0;
+      }
+    }
+  }
+}
+
+.add-button {
+  margin: 16px 0;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  
+  &:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.transactions-section {
+  margin-top: 24px;
+  
+  ion-list-header {
+    padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 12px;
+    
+    h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      color: #000;
+    }
+    
+    p {
+      margin: 4px 0 0 0;
+      font-size: 12px;
+      color: #999;
+    }
+  }
+  
+  .transaction-item {
+    margin-bottom: 8px;
+    border-radius: 12px;
+    border: 1px solid #f0f0f0;
+    
+    &:hover {
+      background-color: #fafafa;
+    }
+    
+    ion-label {
+      h2 {
+        font-weight: 600;
+        font-size: 16px;
+        margin: 0 0 6px 0;
+      }
+      
+      p {
+        font-size: 12px;
+        color: #999;
+        margin: 4px 0;
+        
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  
+  ion-icon {
+    font-size: 80px;
+    color: #ccc;
+    margin-bottom: 16px;
+  }
+  
+  p {
+    margin: 8px 0;
+    color: #666;
+    
+    &:first-of-type {
+      font-size: 18px;
+      font-weight: 600;
+      color: #333;
+    }
+  }
+}
